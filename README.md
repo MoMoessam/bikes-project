@@ -2,7 +2,7 @@
 
 An interactive Streamlit app that analyses hourly Capital Bikeshare rentals in Washington D.C. (2011–2012, 17,379 hours).
 
-**Live app:** https://<your-app>.streamlit.app  *(replace after deploying)*
+**Live app:** https://aknaqmkjtkpnyfvgrcznim.streamlit.app/
 
 ## What the app shows
 - **KPIs:** total rentals, average rentals per hour, peak hour, registered-user share
